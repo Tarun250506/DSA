@@ -6,9 +6,9 @@ class Solution(object):
         while j<len(nums):
             if nums[j] != nums[i-2]:
                 nums[i] = nums[j]
+                k+=1
                 i+=1
                 j+=1
-                k+=1
             else:
                 j+=1
         return k
